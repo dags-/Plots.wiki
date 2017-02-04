@@ -1,4 +1,3 @@
-## Setting up a PlotWorld
 To create a new PlotWorld, you must first create a WorldGenerator for it.  
 The WorldGenerator determines how large plots will be, how wide the boundary walls and paths will be, and what materials will be found at various heights in the world.
 
